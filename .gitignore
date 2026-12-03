@@ -1,0 +1,16 @@
+# build output: attach the .dsf files to a GitHub Release instead of committing them
+dist/
+build/
+# PotPlayer's Default skin, unpacked from the local install by build.py (not ours to redistribute)
+src/
+# local media and captures
+_media/
+shots/
+test/
+*.mp4
+*.mp3
+*.m4a
+*.mkv
+*.reg
+__pycache__/
+*.bak*
