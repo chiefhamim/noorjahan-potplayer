@@ -8,3 +8,4 @@ First public release: Noorjahan Dark and Noorjahan Light.
   control panel (Inter EQ labels), right-click menus, dialog frames, title bar with PotPlayer's icon.
 - Seek and volume thumbs with hover and drag states; red crossed speaker while muted.
 - Readable tooltips for every button.
+- Fix (same day, release files replaced): even side padding when the playlist is hidden (the 5 px video/playlist seam now hides with the dock).

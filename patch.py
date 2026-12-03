@@ -644,14 +644,15 @@ def videoskin_text(t, s):
     """Figma C balance: bottom bar spans the full window width (laid out before the playlist dock),
     and the video + playlist sit inset on the canvas with even 8px gutters."""
     x, y = s.at["canvas"]
-    def gut(align, size):
+    def gut(align, size, extra=""):
         dim = "Height" if align in ("Top", "Bottom") else "Width"
-        return (f"<Static Align='{align}' {dim}='{size}' Image='Noorjahan.png' ImageLeft='{x}' ImageTop='{y}' "
+        return (f"<Static Align='{align}' {extra}{dim}='{size}' Image='Noorjahan.png' ImageLeft='{x}' ImageTop='{y}' "
                 f"ImageWidth='16' ImageHeight='16' LeftMargin='4' RightMargin='4' TopMargin='4' BottomMargin='4' />\n\t\t\t\t")
     pat = re.compile(r"(#include<TopCommon\.txt>\s*)(#include<RightAttach\.txt>\s*)(#include<TopCast\.txt>\s*)(#include<BottomVideo\.txt>)")
     t2, n = pat.subn(lambda m: m.group(1) + m.group(4) + "\n\t\t\t\t"
                      + gut("Top", 8) + gut("Bottom", 8) + gut("Right", 5)
-                     + m.group(2) + gut("Right", 5) + gut("Left", 5) + m.group(3).rstrip(), t)   # 5 + 3px splitter = 8px seam
+                     + m.group(2) + gut("Right", 5, "Contain='CMD_CHAT_PLAYLIST_BROADCAST_TOGGLE' ")   # seam gutter hides with the dock
+                     + gut("Left", 5) + m.group(3).rstrip(), t)   # 5 + 3px splitter = 8px seam; dock hidden -> 5 | 5
     assert n == 1, n
     return t2
 
