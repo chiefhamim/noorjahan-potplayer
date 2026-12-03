@@ -14,3 +14,7 @@ PotPlayer, its Default skin and its logo are the property of Kakao Corp. This re
 PotPlayer's Default skin files: `build.py` unpacks them from the user's own PotPlayer installation. The built `.dsf`
 files contain repainted derivatives of the Default skin's layout and images, as every PotPlayer skin built on Default does.
 `assets/potplayer-icon-256.png` is PotPlayer's application icon, used for the title-bar menu button.
+
+## Sintel (screenshots only)
+The images in `docs/` show frames and cover art from *Sintel* (2010), © Blender Foundation | durian.blender.org,
+licensed under Creative Commons Attribution 3.0. The film itself is not included in this repository.
