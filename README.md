@@ -5,9 +5,14 @@ Fluent-style coloured icons, the Inter typeface, and a bottom bar the same size 
 
 ![Noorjahan Dark and Light](docs/preview.png)
 
+**Control bar:** play/pause centred under the seek bar, coloured Fluent icons, same height as PotPlayer's default.
 ![Control bars, Dark and Light](docs/bars.png)
 
-![Menu](docs/menu.png)
+**Playlist dock**
+![Playlist, Dark and Light](docs/playlist.png)
+
+**Control panel (F7) and right-click menu**
+![Control panel and menu](docs/panel-menu.png)
 
 ## Install
 1. Download `Noorjahan.Dark.dsf` and/or `Noorjahan.Light.dsf` from the [latest release](../../releases/latest).
