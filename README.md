@@ -3,12 +3,9 @@
 A calm, modern skin for [PotPlayer](https://potplayer.daum.net/) in two themes, **Dark** and **Light**:
 Fluent-style coloured icons, the Inter typeface, and a bottom bar the same size as PotPlayer's default.
 
-![Dark](docs/dark-video.png)
-![Light](docs/light-video.png)
+![Noorjahan Dark and Light](docs/preview.png)
 
-| Audio (Dark) | Audio (Light) |
-|---|---|
-| ![Audio, Dark](docs/dark-audio.png) | ![Audio, Light](docs/light-audio.png) |
+![Control bars, Dark and Light](docs/bars.png)
 
 ![Menu](docs/menu.png)
 
@@ -51,7 +48,6 @@ If PotPlayer is installed somewhere else, set `POTPLAYER_DEFAULT_DSF` to the pat
 - [PotPlayer](https://potplayer.daum.net/) by Kakao. This skin is built on PotPlayer's Default skin and uses PotPlayer's own logo; it is not affiliated with Kakao.
 - Icons: [Fluent UI System Icons](https://github.com/microsoft/fluentui-system-icons) (MIT, `fluent/LICENSE`).
 - Font: [Inter](https://github.com/rsms/inter) (SIL Open Font License 1.1, `fonts/OFL.txt`).
-- Screenshots show [Sintel](https://durian.blender.org/) (trailer and music by Jan Morgenstern), © Blender Foundation, CC BY 3.0.
 
 ## License
 MIT for the skin's own code and artwork ([LICENSE](LICENSE)). Inter, the Fluent icons and PotPlayer keep their own terms: see [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md).
