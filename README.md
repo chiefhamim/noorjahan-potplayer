@@ -13,7 +13,7 @@ Fluent-style coloured icons, the Inter typeface, and a bottom bar the same size 
 ![Menu](docs/menu.png)
 
 ## Install
-1. Download `Noorjahan Dark.dsf` and/or `Noorjahan Light.dsf` from the [Releases](../../releases) page.
+1. Download `Noorjahan.Dark.dsf` and/or `Noorjahan.Light.dsf` from the [latest release](../../releases/latest).
 2. Copy them into PotPlayer's `Skins` folder, usually `C:\Program Files\DAUM\PotPlayer\Skins`.
 3. In PotPlayer: right-click → **Skins** → pick **Noorjahan Dark** or **Noorjahan Light**
    (or Preferences → General → Skins).
